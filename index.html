@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Doneshot: shared chores, ticked off only by a photo</title>
+  <meta name="description" content="Chores your group shares, each logged with a photo everyone sees. For iPhone.">
+  <meta name="theme-color" content="#C2410C">
+  <meta name="color-scheme" content="light">
+  <link rel="canonical" href="https://doneshot.pikoulas.com/">
+  <meta property="og:title" content="Doneshot: no photo, no tick">
+  <meta property="og:description" content="Chores your group shares, each logged with a photo everyone sees.">
+  <meta property="og:image" content="https://doneshot.pikoulas.com/media/icon.jpg">
+  <link rel="icon" href="/media/favicon.png">
+  <link rel="apple-touch-icon" href="/media/apple-touch-icon.png">
+  <link rel="preload" href="/fonts/display.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/demo.js" defer></script>
+</head>
+<body class="home">
+  <a class="skip" href="#main">Skip to content</a>
+  <svg hidden aria-hidden="true">
+    <symbol id="i-camera" viewBox="0 0 256 256"><path d="M208,56H180.28L166.65,35.56A8,8,0,0,0,160,32H96a8,8,0,0,0-6.65,3.56L75.71,56H48A24,24,0,0,0,24,80V192a24,24,0,0,0,24,24H208a24,24,0,0,0,24-24V80A24,24,0,0,0,208,56Zm-44,76a36,36,0,1,1-36-36A36,36,0,0,1,164,132Z"/></symbol>
+    <symbol id="i-says" viewBox="0 0 256 256"><path d="M128,24A104,104,0,0,0,36.18,176.88L24.83,210.93a16,16,0,0,0,20.24,20.24l34.05-11.35A104,104,0,1,0,128,24ZM84,140a12,12,0,1,1,12-12A12,12,0,0,1,84,140Zm44,0a12,12,0,1,1,12-12A12,12,0,0,1,128,140Zm44,0a12,12,0,1,1,12-12A12,12,0,0,1,172,140Z"/></symbol>
+    <symbol id="i-bins" viewBox="0 0 256 256"><path d="M216,48H176V40a24,24,0,0,0-24-24H104A24,24,0,0,0,80,40v8H40a8,8,0,0,0,0,16h8V208a16,16,0,0,0,16,16H192a16,16,0,0,0,16-16V64h8a8,8,0,0,0,0-16ZM112,168a8,8,0,0,1-16,0V104a8,8,0,0,1,16,0Zm48,0a8,8,0,0,1-16,0V104a8,8,0,0,1,16,0Zm0-120H96V40a8,8,0,0,1,8-8h48a8,8,0,0,1,8,8Z"/></symbol>
+    <symbol id="i-dishes" viewBox="0 0 256 256"><path d="M216,40V224a8,8,0,0,1-16,0V176H152a8,8,0,0,1-8-8,268.75,268.75,0,0,1,7.22-56.88c9.78-40.49,28.32-67.63,53.63-78.47A8,8,0,0,1,216,40Zm-96.11-1.31a8,8,0,1,0-15.78,2.63L111.89,88H88V40a8,8,0,0,0-16,0V88H48.11l7.78-46.68a8,8,0,1,0-15.78-2.63l-8,48A8.17,8.17,0,0,0,32,88a48.07,48.07,0,0,0,40,47.32V224a8,8,0,0,0,16,0V135.32A48.07,48.07,0,0,0,128,88a8.17,8.17,0,0,0-.11-1.31Z"/></symbol>
+    <symbol id="i-feed" viewBox="0 0 256 256"><path d="M240,108a28,28,0,1,1-28-28A28,28,0,0,1,240,108ZM72,108a28,28,0,1,0-28,28A28,28,0,0,0,72,108ZM92,88A28,28,0,1,0,64,60,28,28,0,0,0,92,88Zm72,0a28,28,0,1,0-28-28A28,28,0,0,0,164,88Zm23.12,60.86a35.3,35.3,0,0,1-16.87-21.14,44,44,0,0,0-84.5,0A35.25,35.25,0,0,1,69,148.82,40,40,0,0,0,88,224a39.48,39.48,0,0,0,15.52-3.13,64.09,64.09,0,0,1,48.87,0,40,40,0,0,0,34.73-72Z"/></symbol>
+  </svg>
+
+  <div class="hero">
+    <header class="top">
+      <a class="brand" href="/" translate="no" aria-current="page"><img src="/media/favicon.png" alt="" width="32" height="32">Doneshot</a>
+      <nav aria-label="Help and policies"><a href="/support/">Support</a><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a></nav>
+    </header>
+
+    <main id="main" class="scene">
+      <div class="pitch">
+        <h1>No&nbsp;photo, no&nbsp;tick.</h1>
+        <p class="lede">Doneshot is for a group that shares chores: flatmates, a family, friends. Each of you ticks a chore off the only way there is, by taking a photo of it done, and the whole group sees who did what.</p>
+        <div class="get">
+          <a class="store" href="https://apps.apple.com/app/id6834554220">Get Doneshot on the App Store</a>
+          <p class="note">For iPhone. Free for one list of your own.</p>
+        </div>
+      </div>
+
+      <section class="stage" aria-label="Try it: three chores in Flat 4B">
+        <div class="phone">
+          <div class="cat" data-pose="approve" aria-hidden="true">
+            <img class="lazy" src="/media/cat-lazy.webp" alt="" width="480" height="328" fetchpriority="high">
+            <img class="whistle" src="/media/cat-whistle.webp" alt="" width="457" height="480">
+            <img class="leap" src="/media/cat-leap.webp" alt="" width="480" height="271">
+            <img class="approve" src="/media/cat-approve.webp" alt="" width="450" height="480">
+            <svg class="sparks" viewBox="-100 -100 200 200"><path d="M-5-60 0-96 5-60Z"/><path d="M-5-60 0-88 5-60Z" transform="rotate(42)"/><path d="M-5-60 0-96 5-60Z" transform="rotate(84)"/><path d="M-5-60 0-88 5-60Z" transform="rotate(-42)"/><path d="M-5-60 0-96 5-60Z" transform="rotate(-84)"/><path d="M-5-60 0-84 5-60Z" transform="rotate(-124)"/></svg>
+            <p class="asks"></p>
+          </div>
+          <div class="screen">
+            <p class="group">Flat 4B</p>
+            <p class="count"><b>1</b> of 3 done today</p>
+            <div class="day" aria-hidden="true">
+              <i class="now" style="--at: 0.556"></i>
+              <i class="mark late" style="--at: 0.111"></i><i class="mark" style="--at: 0.667"></i><i class="mark" style="--at: 0.833"></i>
+              <p class="hours"><span>6 AM</span><span>12 PM</span><span>6 PM</span><span>12 AM</span></p>
+            </div>
+            <ul class="chores">
+              <li class="chore done" data-by="Ben" data-at="3:40&nbsp;PM" data-says="Bins are out. Promise.">
+                <svg class="tile" aria-hidden="true"><use href="#i-bins"/></svg>
+                <div class="words"><p class="what">Bins out</p><p class="status" data-due="Overdue 2 days · Ben’s turn">Done by Ben · 3:40&nbsp;PM</p></div>
+                <span class="turn" aria-hidden="true">B</span>
+                <img class="proof" src="/media/demo-bins-1.webp" alt="Three bins at the kerb" width="640" height="640">
+              </li>
+              <li class="chore" data-by="you" data-at="just now" data-says="Dishes are done. Basically.|I did them yesterday.|They’re clean enough.">
+                <svg class="tile" aria-hidden="true"><use href="#i-dishes"/></svg>
+                <div class="words"><p class="what">Dishes</p><p class="status" data-due="Due 6:00&nbsp;PM · your turn">Due 6:00&nbsp;PM · your turn</p></div>
+                <button class="shoot" type="button" aria-label="Take the Photo: Dishes"><svg aria-hidden="true"><use href="#i-camera"/></svg></button>
+                <img class="proof" src="/media/demo-dishes-1.webp" alt="Clean plates on the rack" width="640" height="640">
+              </li>
+              <li class="chore" data-by="you" data-at="just now" data-says="Fed Miso already.|Miso says she ate.|Ask the cat.">
+                <svg class="tile" aria-hidden="true"><use href="#i-feed"/></svg>
+                <div class="words"><p class="what">Feed Miso</p><p class="status" data-due="Due 9:00&nbsp;PM · anyone">Due 9:00&nbsp;PM · anyone</p></div>
+                <button class="shoot" type="button" aria-label="Take the Photo: Feed Miso"><svg aria-hidden="true"><use href="#i-camera"/></svg></button>
+                <img class="proof" src="/media/demo-feed-1.webp" alt="A cat at its bowl" width="640" height="640">
+              </li>
+            </ul>
+            <p class="tabs" aria-hidden="true"><b>Chores</b><span>Group</span></p>
+            <div class="camera" aria-hidden="true">
+              <p class="pill what"></p>
+              <div class="finder"><img src="/media/demo-bins-1.webp" alt="" width="640" height="640"><i class="guide"></i><p class="pill">Show it done</p></div>
+              <i class="shutter"></i>
+            </div>
+            <img class="flying" src="/media/demo-bins-1.webp" alt="" aria-hidden="true" hidden>
+          </div>
+        </div>
+
+        <div class="pile" aria-hidden="true"></div>
+
+        <div class="try" hidden>
+          <p class="prompt"></p>
+          <div class="ways">
+            <button class="say" type="button"><svg aria-hidden="true"><use href="#i-says"/></svg>Just Say It’s Done</button>
+            <button class="take" type="button"><svg aria-hidden="true"><use href="#i-camera"/></svg>Take the Photo</button>
+            <button class="again" type="button" hidden>Start Over</button>
+          </div>
+          <p class="heard" role="status"></p>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <section class="there">
+    <img src="/media/street.webp" alt="A ginger cat on a street at sunset, photographing two bins with his phone" width="1024" height="1152" loading="lazy">
+    <div>
+      <h2>Taken there and&nbsp;then</h2>
+      <p>The photo comes from the camera, never from the library. It goes on the chore with who took it and when, for everyone in the group to see.</p>
+    </div>
+  </section>
+
+  <section class="seen" aria-labelledby="seen">
+    <h2 id="seen">The whole group sees who did what</h2>
+    <ul class="screens">
+      <li>
+        <h3>Turns, kept for you</h3>
+        <p>Whose turn it is and who comes next. Or let anyone do it.</p>
+        <img src="/media/shot-03.webp" alt="Bins out, every Wednesday by 8:00 PM: its notes, your turn today, then Ben, Cy and Dee, and the photos of past weeks below" width="600" height="1304" loading="lazy">
+      </li>
+      <li>
+        <h3>Every photo, on its chore</h3>
+        <p>Who took it and when, with their note and the thanks.</p>
+        <img src="/media/shot-02.webp" alt="Dee’s photo of the dishes, today at 1:05 PM, with her note “Even the big pan” and thanks from Ben and you" width="600" height="1304" loading="lazy">
+      </li>
+      <li>
+        <h3>A fair share, from the photos</h3>
+        <p>Everyone’s minutes this week, streaks, and a prize.</p>
+        <img src="/media/shot-07.webp" alt="Flat 4B’s fair share this week: Cy 50 minutes, Ben 25, Dee 20 and away, you 5, against a fair 25 each; Cy leads, the prize is that the winner picks the takeaway, and 42 days in a row with nothing missed" width="600" height="1304" loading="lazy">
+      </li>
+      <li>
+        <h3>Every group, at a glance</h3>
+        <p>Today on its timeline, and the chore that’s next.</p>
+        <img src="/media/shot-04.webp" alt="Groups: Flat 4B’s day on its timeline, the plants overdue and the bins due at 8:00 PM, then The Family’s, its table set" width="600" height="1304" loading="lazy">
+      </li>
+    </ul>
+  </section>
+
+  <section class="any" aria-labelledby="any">
+    <div class="in">
+      <h2 id="any">The bins <img src="/media/demo-bins-1.webp" alt="" width="640" height="640" loading="lazy"> the&nbsp;dishes <img src="/media/demo-dishes-1.webp" alt="" width="640" height="640" loading="lazy"> the&nbsp;laundry <img src="/media/demo-laundry-1.webp" alt="" width="640" height="640" loading="lazy"> the&nbsp;plants <img src="/media/demo-plants-2.webp" alt="" width="640" height="640" loading="lazy"> and whoever feeds the cat.</h2>
+      <div class="who">
+        <p>For flatmates, a family, friends: any group that shares what has to be done.</p>
+        <p>Only the people you invite can join. There is nothing to sign up for.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="price" aria-labelledby="price">
+    <h2 id="price">Free on your own</h2>
+    <div class="offers">
+      <div class="offer">
+        <h3>Free</h3>
+        <p>One list of your own, with everything but inviting.</p>
+        <ul>
+          <li>As many chores as you like, each ticked only by a photo</li>
+          <li>Turns, due times and a reminder before</li>
+          <li>Widgets on the Home Screen and the Lock Screen</li>
+          <li>Joining any group you're invited to</li>
+        </ul>
+      </div>
+      <div class="offer pro">
+        <img class="trophy" src="/media/cat-trophy.webp" alt="" width="424" height="480" loading="lazy">
+        <h3>A group</h3>
+        <p>One of you subscribes, and the groups they start or are in have it, for everyone in them.</p>
+        <ul>
+          <li>Invite people by link or code</li>
+          <li>As many lists of your own as you like</li>
+          <li>Everyone else in the group pays nothing</li>
+        </ul>
+        <p class="plans"><b>$19.99</b> a year or <b>$3.99</b> a month after 14 days free, until you cancel. The App Store shows the price in your currency before you buy.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="notes">
+    <div>
+      <h2>What a photo proves</h2>
+      <p>A photo in Doneshot shows what the person who took it chose to photograph, at the time it was taken. Doneshot does not check that a chore was done well, or done at all, and settling who did what is up to your group.</p>
+    </div>
+    <div>
+      <h2>Kept in the group</h2>
+      <p>No account and no sign-up: a group syncs through Apple’s iCloud sharing, only the people its starter invites can join, and everyone in the group sees its photos. Doneshot has no server of its own. <a href="/privacy/">The privacy policy</a> says what is kept and where.</p>
+    </div>
+  </section>
+
+  <footer class="foot">
+    <div class="in">
+      <img class="lounger" src="/media/cat-lazy.webp" alt="" width="480" height="328" loading="lazy">
+      <nav aria-label="More"><a href="/support/">Support</a><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a><a href="mailto:spyridwn.pd@gmail.com">spyridwn.pd@gmail.com</a></nav>
+      <p>Doneshot is made by <a href="https://pikoulas.com/">Spyridon Pikoulas</a>. This site sets no cookies and counts no visits.</p>
+      <p>Apple, iPhone and App Store are trademarks of Apple Inc.</p>
+    </div>
+  </footer>
+</body>
+</html>
